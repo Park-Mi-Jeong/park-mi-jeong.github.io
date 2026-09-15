@@ -162,7 +162,9 @@
     body.append(make("p", "publication-title-secondary", secondaryTitle));
     const issue = item.issue ? `, ${item.issue}` : "";
     const pages = item.pages ? `, ${item.pages}` : "";
-    body.append(make("p", "publication-meta", `${item.authors} · ${item.journal}${issue}${pages}`));
+    const authors = lang === "en" ? (item.authorsEn || item.authors) : item.authors;
+    const journal = lang === "en" ? (item.journalEn || item.journal) : item.journal;
+    body.append(make("p", "publication-meta", `${authors} · ${journal}${issue}${pages}`));
 
     const details = make("details", "publication-details");
     details.append(make("summary", "", t("abstractToggle")));
@@ -176,10 +178,11 @@
       if (item.abstractEn) blocks.push(abstractBlock(t("abstractEn"), item.abstractEn));
     }
     abstractContent.append(...blocks);
-    if (item.citation) {
+    const citationText = lang === "en" ? (item.citationEn || item.citation) : item.citation;
+    if (citationText) {
       const citation = make("section", "citation-block");
       citation.append(make("h4", "", t("citation")));
-      citation.append(make("p", "", item.citation));
+      citation.append(make("p", "", citationText));
       abstractContent.append(citation);
     }
     details.append(abstractContent);
@@ -197,7 +200,7 @@
     const term = searchInput.value.trim().toLocaleLowerCase(lang === "ko" ? "ko-KR" : "en-US");
     const selectedYear = yearSelect.value;
     return data.publications.filter((item) => {
-      const haystack = `${item.title} ${item.titleEn} ${item.authors} ${item.journal}`.toLocaleLowerCase();
+      const haystack = `${item.title} ${item.titleEn} ${item.authors} ${item.authorsEn || ""} ${item.journal} ${item.journalEn || ""} ${item.citationEn || ""}`.toLocaleLowerCase();
       return (selectedYear === "all" || String(item.year) === selectedYear) && (!term || haystack.includes(term));
     });
   };
