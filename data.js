@@ -1,6 +1,21 @@
 window.SITE_DATA = {
   "publications": [
     {
+      "number": 81,
+      "authors": "강정안, 김혜진, & 박미정",
+      "title": "중학생과 가정과 교사의 가정교과 이미지 유형 비교: Q방법론을 중심으로",
+      "titleEn": "A Comparison of Middle School Student’s and Home Economics Teacher’s Subjective Images of Home Economics: A Q-Methodological Approach",
+      "journal": "Human Ecology Research",
+      "year": 2026,
+      "issue": "64(3)",
+      "pages": "455~470",
+      "citation": "강정안, 김혜진, & 박미정 (2026). 중학생과 가정과 교사의 가정교과 이미지 유형 비교: Q방법론을 중심으로. Human Ecology Research, 64(3), 455~470.",
+      "abstractKo": "",
+      "abstractEn": "This study compared middle school students’ and home economics teachers’ subjective images of home economics using Q methodology. A Q-population was constructed from literature, previous studies, and online sources, and 25 Q-statements were selected through expert validation. Participants were 25 ninth-grade students and 25 home economics teachers with more than 5 years of teaching experience. Q-sort data were analyzed using principal component analysis with Q-Method Software. Four image types were identified among students: Experiential Practical Life Competency, Character and Responsible Living Attitude, Healthy Adolescent Development Support, and Sustainable Living Practice. Four types were also identified among teachers: Independent Life Management Competency, Self-Esteem and Relational Competency, Holistic Growth and Citizenship, and Everyday Life Competency. Both groups did not support the traditional view of home economics as a subject more suitable for female students; rather, they perceived it as a universal life education subject that supports practical problem solving and preparation for independent living. However, students emphasized its practical and experiential value, whereas home economics teachers highlighted broader educational values, including self-formation, relationship building, value formation, citizenship, and life-course development. These findings suggest that home economics classes should connect students’ life-centered learning needs with the educational values pursued by teachers. They also highlight the need to strengthen public understanding of home economics as an essential life education subject that promotes quality of life and practical life competencies.",
+      "doi": "10.6115/her.2026.032",
+      "sourceUrl": ""
+    },
+    {
       "number": 80,
       "authors": "강정안, & 박미정",
       "title": "학생 행위주체성 향상을 위한 지속가능한 소비자교육 프로그램 개발 및 실행 효과",
